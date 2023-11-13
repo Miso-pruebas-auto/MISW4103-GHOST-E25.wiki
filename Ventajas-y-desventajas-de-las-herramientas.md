@@ -17,7 +17,13 @@
 ## Playwright
 
 ### Ventajas:
-- Lorem...
+- Permite el soporte multi-navegador ya que es compatible con varios navegadores, incluyendo Chromium, Firefox y WebKit, lo que permite realizar pruebas de compatibilidad en diferentes entornos de navegador.
+- Ofrece un conjunto amplio de funciones para interactuar con elementos de la página.
+- Permite ejecutar las pruebas en segundo plano, lo que facilita la integración con sistemas de CI/CD y la automatización en entornos de desarrollo.
 
 ### Desventajas:
-- Lorem...
+- Para usuarios nuevos, puede haber una curva de aprendizaje al principio, especialmente si no están familiarizados con conceptos de automatización de pruebas y JavaScript.
+- Puede requerir más recursos en comparación con herramientas más ligeras, lo que podría ser un problema en sistemas con limitaciones de recursos.
+- Aunque Playwright es robusto, aún puede haber problemas de compatibilidad con algunos sitios web o inestabilidades, especialmente cuando se trabaja con versiones tempranas de la herramienta.
+- Puede haber algunos pasos adicionales en la instalación y configuración, dependiendo del entorno y las necesidades específicas del proyecto.
+Documentación en desarrollo.
