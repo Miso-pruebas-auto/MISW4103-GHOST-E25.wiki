@@ -17,4 +17,4 @@
 
  [Escenarios de Prueba](escenarios)
 
- [Pros y Contra de la Herramienta](Ventajas-y-desventajas-de-las-herramientasa)
+ [Pros y Contra de la Herramienta](https://github.com/nipoanz/MISW4103-GHOST-E25/wiki/Ventajas-y-desventajas-de-las-herramientas)
