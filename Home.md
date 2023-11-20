@@ -11,10 +11,11 @@
 | Lesmes             | Camilo          | c.lesmesl@uniandes.edu.co        | [lesmesl](https://github.com/lesmesl)         |
 
 
+## **Semana 5**
+ - [Funcionalidades de Prueba](funcionalidades)
+ - [Escenarios de Prueba](escenarios)
+ - [Ventajas y desventajas de las herramientas](Ventajas-y-desventajas-de-las-herramientas)
 
-## Semana 5
- [Funcionalidades de Prueba](funcionalidades)
-
- [Escenarios de Prueba](escenarios)
-
- [Pros y Contra de la Herramienta](https://github.com/nipoanz/MISW4103-GHOST-E25/wiki/Ventajas-y-desventajas-de-las-herramientas)
+## **Semana 6**
+ - [Funcionalidades de Prueba](funcionalidades)
+ - [Ventajas y desventajas de las herramientas VRT](ventajas-y-desventajas-de-las-herramientas-vrt)
