@@ -1,5 +1,4 @@
 # Entregables por semana
----
 
 ## **Semana 5**
  - [Funcionalidades de Prueba](funcionalidades)
