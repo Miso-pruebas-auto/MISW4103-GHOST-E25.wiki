@@ -22,5 +22,5 @@
 
 
 ## **Semana 7**
- - [Reportes de incidencias](reportes-semana-6)
+ - [Reportes de incidencias](reportes-semana-7)
  - [Escenarios Generados](escenarios-generados)
