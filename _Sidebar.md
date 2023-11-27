@@ -8,3 +8,7 @@
 ## **Semana 6**
  - [Funcionalidades de Prueba](funcionalidades)
  - [Ventajas y desventajas de las herramientas VRT](ventajas-y-desventajas-de-las-herramientas-vrt)
+
+## **Semana 7**
+ - [Reportes de incidencias](reportes-semana-6)
+ - [Escenarios Generados](escenarios-generados)
