@@ -10,5 +10,5 @@
  - [Ventajas y desventajas de las herramientas VRT](ventajas-y-desventajas-de-las-herramientas-vrt)
 
 ## **Semana 7**
- - [Reportes de incidencias](reportes-semana-6)
+ - [Reportes de incidencias](reportes-semana-7)
  - [Escenarios Generados](escenarios-generados)
