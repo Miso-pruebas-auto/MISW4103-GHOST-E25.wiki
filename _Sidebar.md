@@ -14,4 +14,5 @@
  - [Escenarios Generados](escenarios-generados)
 
 ## **Semana 8**
+ - [Reportes de incidencias](Reportes-de-incidencias-Sem1)
  - [Estrategia de pruebas](estrategia-de-pruebas)
