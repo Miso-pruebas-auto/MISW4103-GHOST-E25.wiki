@@ -25,4 +25,5 @@
  - [Reportes de incidencias](reportes-semana-7)
  - [Escenarios Generados](escenarios-generados)
 
-## **Semana 8**
+## **Semana 8**.
+ - [Estrategia de pruebas](estrategia-de-pruebas)
