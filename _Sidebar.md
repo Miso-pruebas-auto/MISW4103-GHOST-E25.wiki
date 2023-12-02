@@ -14,3 +14,4 @@
  - [Escenarios Generados](escenarios-generados)
 
 ## **Semana 8**
+ - [Estrategia de pruebas](estrategia de pruebas)
