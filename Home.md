@@ -28,3 +28,4 @@
 ## **Semana 8**.
  - [Estrategia de pruebas](estrategia-de-pruebas)
  - [Reportes de incidencias](Reportes-de-incidencias-Sem1)
+ - [Pros y Contras de las herramientas](pros-contras-herramientas)
