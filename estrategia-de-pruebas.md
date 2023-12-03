@@ -1,2 +1,2 @@
 ## Estrategia de Pruebas
-[Estrategia pruebas demo.docx (1).pdf](https://github.com/Miso-pruebas-auto/MISW4103-GHOST-E25/files/13538042/Estrategia.pruebas.demo.docx.1.pdf)
+[Estrategia de Pruebas](https://docs.google.com/document/d/1BaZXPP8hprxiuusnbXI9QEPhLfvhZzQT)
