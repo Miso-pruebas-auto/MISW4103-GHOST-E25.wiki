@@ -26,6 +26,7 @@
  - [Escenarios Generados](escenarios-generados)
 
 ## **Semana 8**.
+ - [Inventario de pruebas exploratorias](pruebas-exploratorias)
  - [Estrategia de pruebas](estrategia-de-pruebas)
  - [Reportes de incidencias](https://github.com/Miso-pruebas-auto/MISW4103-GHOST-E25/wiki/Reportes-de-incidencias-%E2%80%90-Semana-1)
  - [Pros y Contras de las herramientas](pros-contras-herramientas)
