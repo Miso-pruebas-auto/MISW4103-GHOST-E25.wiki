@@ -19,3 +19,4 @@
  - [Estrategia de pruebas](estrategia-de-pruebas)
  - [Pros y Contras de las herramientas](pros-contras-herramientas)
  - [Retrospectiva](retrospectiva)
+ - [video](video)
